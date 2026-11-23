@@ -6,8 +6,8 @@
 
 ## 下载与启动
 
-1. 打开 [最新版本](https://github.com/elpsycongroo4869-boop/rexim/releases/latest)。
-2. 在 **Assets** 中下载 `WealthTrainer-1.5.2-win-x64.zip`。不要选择 GitHub 自动生成的 `Source code`，它不是可运行的软件。
+1. 打开 [最新发布页](https://github.com/elpsycongroo4869-boop/rexim/releases/latest)，当前正式版为 **1.5.8**。
+2. 在 **Assets** 中下载 `WealthTrainer-1.5.8-win-x64.zip`，也可以 [直接下载](https://github.com/elpsycongroo4869-boop/rexim/releases/download/v1.5.8/WealthTrainer-1.5.8-win-x64.zip)。不要选择 GitHub 自动生成的 `Source code`。
 3. 将整个 ZIP 解压到一个有写入权限的文件夹。
 4. 双击文件夹中的 `致富模拟器.exe`。
 
@@ -15,7 +15,7 @@
 
 **不能只复制 EXE。** `resources`、`locales`、DLL 和其他配套文件必须一起保留；不要在压缩包内部直接运行。
 
-![A股K线回放训练界面](https://github.com/elpsycongroo4869-boop/rexim/releases/download/v1.5.1/replay-overview.png)
+![1.5.8 A 股回放小屏布局：主图、成交量和 MACD](assets/replay-v1.5.8.png)
 
 ## A股回放
 
@@ -24,6 +24,8 @@
 - 右侧 **市价 / 限价 / 指标** 页签分别管理交易、挂单和指标，左侧查看账户、风控与记录。
 - 持仓止盈止损可输入百分比，或在图上分别拖动对应水平线；清除一条线不会清除另一条。
 - 成交量、MACD、KDJ、RSI 使用独立指标窗格，可调整高度、排序、收起、放大和移除。
+- 小屏上可点顶部左、右侧栏开关旁的「收起顶部工具区」，再点同一个按钮展开。账户栏和交易栏也可各自收起，布局会记住。
+- 点击主图左侧的尺子，在图上点两下，可查看价差、涨跌幅及 K 线根数。
 - 主图与副图的时间轴、缩放、十字光标联动；信号库可用于观察历史信号，不代表推荐买卖。
 - 配色默认红涨绿跌，可切换为绿涨红跌；一次修改作用于所有股票与蜡烛图分屏，立即保存到本地档案，关闭重开仍保留。图表专注模式可临时隐藏左右侧栏。
 
@@ -57,7 +59,7 @@
 
 **Windows 显示未知发布者？**
 
-本版未进行商业代码签名。请确认下载自本仓库 Releases，使用附件 `WealthTrainer-1.5.2-win-x64.zip.sha256` 核对文件；不要关闭系统防护，也不要忽略明确的恶意软件告警。
+本版未进行商业代码签名。请确认下载自本仓库 Releases，使用相应的 `.sha256` 附件核对文件；不要关闭系统防护，也不要忽略明确的恶意软件告警。
 
 **程序无法启动或提示缺少文件？**
 
@@ -77,13 +79,13 @@
 
 ## 文件校验
 
-发布附件包含 `WealthTrainer-1.5.2-win-x64.zip.sha256`。Windows PowerShell 可计算 ZIP 的校验值：
+发布附件包含 `WealthTrainer-1.5.8-win-x64.zip.sha256`。Windows PowerShell 可计算 ZIP 的校验值：
 
 ```powershell
-Get-FileHash -LiteralPath '.\WealthTrainer-1.5.2-win-x64.zip' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\WealthTrainer-1.5.8-win-x64.zip' -Algorithm SHA256
 ```
 
-将结果与 `WealthTrainer-1.5.2-win-x64.zip.sha256` 对照一致后再解压。本地说明见包内 `使用说明.txt`，完整历史更新记录见包内 `更新记录.txt`，仓库版本摘要见 [CHANGELOG.md](CHANGELOG.md)。
+将结果与 `WealthTrainer-1.5.8-win-x64.zip.sha256` 对照一致后再解压。本地说明见包内 `使用说明.txt`，完整历史更新记录见包内 `更新记录.txt`，仓库版本摘要见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 声明
 
