@@ -6,8 +6,8 @@
 
 ## 下载与启动
 
-1. 打开 [最新发布页](https://github.com/elpsycongroo4869-boop/rexim/releases/latest)，当前正式版为 **1.5.8**。
-2. 在 **Assets** 中下载 `WealthTrainer-1.5.8-win-x64.zip`，也可以 [直接下载](https://github.com/elpsycongroo4869-boop/rexim/releases/download/v1.5.8/WealthTrainer-1.5.8-win-x64.zip)。不要选择 GitHub 自动生成的 `Source code`。
+1. 打开 [最新发布页](https://github.com/elpsycongroo4869-boop/rexim/releases/latest)，当前正式版为 **1.5.9**。
+2. 在 **Assets** 中下载 `WealthTrainer-1.5.9-win-x64.zip`，也可以 [直接下载](https://github.com/elpsycongroo4869-boop/rexim/releases/download/v1.5.9/WealthTrainer-1.5.9-win-x64.zip)。不要选择 GitHub 自动生成的 `Source code`。
 3. 将整个 ZIP 解压到一个有写入权限的文件夹。
 4. 双击文件夹中的 `致富模拟器.exe`。
 
@@ -22,8 +22,11 @@
 - 启动默认进入 A股回放。图表顶部可以指定股票、随机抽取、切换日K/周K/月K。
 - 顶部蓝色 **下一根** 按钮推进一根K线；旁边可开始或暂停自动回放，速度支持 1×、2×、4×、8×。
 - 右侧 **市价 / 限价 / 指标** 页签分别管理交易、挂单和指标，左侧查看账户、风控与记录。
+- 市价区的「平多仓」用来卖掉已有多仓，「平空仓」用来结束已有空仓；它们不是开反向仓的按钮。
 - 持仓止盈止损可输入百分比，或在图上分别拖动对应水平线；清除一条线不会清除另一条。
+- 止盈、止损可以各自设置，也可以都不填。左侧尺子旁的「多头测算／空头测算」只画图：点进场、点目标，随后可拖动测算的控制点；测算不影响订单或持仓。
 - 成交量、MACD、KDJ、RSI 使用独立指标窗格，可调整高度、排序、收起、放大和移除。
+- 已开启的均线在图表顶部显示彩色名称和值；移动十字光标时，可查看对应 K 线上的均线值。
 - 小屏上可点顶部左、右侧栏开关旁的「收起顶部工具区」，再点同一个按钮展开。账户栏和交易栏也可各自收起，布局会记住。
 - 点击主图左侧的尺子，在图上点两下，可查看价差、涨跌幅及 K 线根数。
 - 主图与副图的时间轴、缩放、十字光标联动；信号库可用于观察历史信号，不代表推荐买卖。
@@ -79,13 +82,13 @@
 
 ## 文件校验
 
-发布附件包含 `WealthTrainer-1.5.8-win-x64.zip.sha256`。Windows PowerShell 可计算 ZIP 的校验值：
+发布附件包含 `WealthTrainer-1.5.9-win-x64.zip.sha256`。Windows PowerShell 可计算 ZIP 的校验值：
 
 ```powershell
-Get-FileHash -LiteralPath '.\WealthTrainer-1.5.8-win-x64.zip' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\WealthTrainer-1.5.9-win-x64.zip' -Algorithm SHA256
 ```
 
-将结果与 `WealthTrainer-1.5.8-win-x64.zip.sha256` 对照一致后再解压。本地说明见包内 `使用说明.txt`，完整历史更新记录见包内 `更新记录.txt`，仓库版本摘要见 [CHANGELOG.md](CHANGELOG.md)。
+将结果与 `WealthTrainer-1.5.9-win-x64.zip.sha256` 对照一致后再解压。本地说明见包内 `使用说明.txt`，完整历史更新记录见包内 `更新记录.txt`，仓库版本摘要见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 声明
 
