@@ -5,6 +5,9 @@
 **最新正式版：1.5.9 · Windows 10/11 x64 · 约 230 MB**
 
 [直接下载 1.5.9 便携 ZIP](https://github.com/elpsycongroo4869-boop/rexim/releases/download/v1.5.9/WealthTrainer-1.5.9-win-x64.zip) · [最新发布与校验文件](https://github.com/elpsycongroo4869-boop/rexim/releases/latest) · [更新日志](CHANGELOG.md) · [使用指南](USER-GUIDE.md)
+通过网盘分享的文件：WealthTrainer-1.5.9-win-x64.zip
+链接: https://pan.baidu.com/s/1cjey7rkGbliQLNqwx9XBSQ?pwd=1111 提取码: 1111 
+--来自百度网盘超级会员v9的分享
 
 完整解压后双击 `致富模拟器.exe`，无需安装。历史数据随包提供，按需从本地读取；用虚拟资金练习，不连接真实证券账户。
 
