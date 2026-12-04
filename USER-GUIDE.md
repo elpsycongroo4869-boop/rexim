@@ -6,8 +6,8 @@
 
 ## 下载与启动
 
-1. 打开 [最新发布页](https://github.com/elpsycongroo4869-boop/rexim/releases/latest)，当前正式版为 **1.5.9**。
-2. 在 **Assets** 中下载 `WealthTrainer-1.5.9-win-x64.zip`，也可以 [直接下载](https://github.com/elpsycongroo4869-boop/rexim/releases/download/v1.5.9/WealthTrainer-1.5.9-win-x64.zip)。不要选择 GitHub 自动生成的 `Source code`。
+1. 打开 [最新发布页](https://github.com/elpsycongroo4869-boop/ashare-simulator/releases/latest)，当前正式版为 **1.5.9**。
+2. 在 **Assets** 中下载 `WealthTrainer-1.5.9-win-x64.zip`，也可以 [直接下载](https://github.com/elpsycongroo4869-boop/ashare-simulator/releases/download/v1.5.9/WealthTrainer-1.5.9-win-x64.zip)。不要选择 GitHub 自动生成的 `Source code`。
 3. 将整个 ZIP 解压到一个有写入权限的文件夹。
 4. 双击文件夹中的 `致富模拟器.exe`。
 
@@ -78,7 +78,7 @@
 
 **如何报告问题？**
 
-在 [Issues](https://github.com/elpsycongroo4869-boop/rexim/issues) 提供软件版本、Windows版本、复现步骤、报错文字和截图。不要公开上传个人 `UserData`、备份、密码或真实证券账户信息。
+在 [Issues](https://github.com/elpsycongroo4869-boop/ashare-simulator/issues) 提供软件版本、Windows版本、复现步骤、报错文字和截图。不要公开上传个人 `UserData`、备份、密码或真实证券账户信息。
 
 ## 文件校验
 

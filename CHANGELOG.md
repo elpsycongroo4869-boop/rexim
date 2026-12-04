@@ -2,7 +2,7 @@
 
 ## 1.5.9 · 2026-12-01
 
-[正式版下载与发布说明](https://github.com/elpsycongroo4869-boop/rexim/releases/tag/v1.5.9)
+[正式版下载与发布说明](https://github.com/elpsycongroo4869-boop/ashare-simulator/releases/tag/v1.5.9)
 
 - 取消交易必须同时填写止盈止损的勾选和拦截，旧存档中的勾选不再生效。可选止盈止损、挂单与触发功能保留。
 - 尺子旁新增「多头测算」和「空头测算」，支持拖动进场、目标、止损控制点，并显示价格区间和盈亏比。不发送订单。
@@ -11,7 +11,7 @@
 
 ## 1.5.8 · 2026-11-24
 
-[正式版下载与发布说明](https://github.com/elpsycongroo4869-boop/rexim/releases/tag/v1.5.8)
+[正式版下载与发布说明](https://github.com/elpsycongroo4869-boop/ashare-simulator/releases/tag/v1.5.8)
 
 - 顶部新增工具区收起／展开按钮，替代上一版放大缩小按钮。左右侧栏仍可独立收起；图表工具区收起时保留周期和回放操作。
 - 多个指标副图在小屏上会自动压缩，可分别调整高度、折叠或放大。新增图表尺子，支持测量价差、涨跌幅和 K 线根数。

@@ -4,7 +4,7 @@
 
 **最新正式版：1.5.9 · Windows 10/11 x64 · 约 230 MB**
 
-[直接下载 1.5.9 便携 ZIP](https://github.com/elpsycongroo4869-boop/rexim/releases/download/v1.5.9/WealthTrainer-1.5.9-win-x64.zip) · [最新发布与校验文件](https://github.com/elpsycongroo4869-boop/rexim/releases/latest) · [更新日志](CHANGELOG.md) · [使用指南](USER-GUIDE.md)
+[直接下载 1.5.9 便携 ZIP](https://github.com/elpsycongroo4869-boop/ashare-simulator/releases/download/v1.5.9/WealthTrainer-1.5.9-win-x64.zip) · [最新发布与校验文件](https://github.com/elpsycongroo4869-boop/ashare-simulator/releases/latest) · [更新日志](CHANGELOG.md) · [使用指南](USER-GUIDE.md)
 通过网盘分享的文件：WealthTrainer-1.5.9-win-x64.zip
 链接: https://pan.baidu.com/s/1cjey7rkGbliQLNqwx9XBSQ?pwd=1111 提取码: 1111 
 --来自百度网盘超级会员v9的分享
@@ -36,7 +36,7 @@
 
 ## 三步开始
 
-1. 在 [最新发布页](https://github.com/elpsycongroo4869-boop/rexim/releases/latest) 的 **Assets** 下载 Windows 便携 ZIP。
+1. 在 [最新发布页](https://github.com/elpsycongroo4869-boop/ashare-simulator/releases/latest) 的 **Assets** 下载 Windows 便携 ZIP。
 2. **完整解压**到一个可写入的文件夹，双击 `致富模拟器.exe`。不要只复制 EXE，也不要下载 `Source code` 作为运行包。
 3. 进入 **A 股回放**，点击「随机抽取」，用「下一根」推进行情，再进行模拟买卖。
 
@@ -47,4 +47,4 @@
 - 本地昵称不是云端账号，数据不会自动跨设备同步。升级前先导出备份，分享时不要附带自己的 `UserData`。
 - 本版未进行商业代码签名。请从本仓库 Releases 下载，按附件校验文件核对，不要关闭系统安全防护。
 
-详细操作、备份和校验见 [使用指南](USER-GUIDE.md)，使用问题欢迎在 [Issues](https://github.com/elpsycongroo4869-boop/rexim/issues) 反馈。本仓库仅发布软件与说明，不单独发布开发源码或个人存档；第三方依赖保留原有许可文件。
+详细操作、备份和校验见 [使用指南](USER-GUIDE.md)，使用问题欢迎在 [Issues](https://github.com/elpsycongroo4869-boop/ashare-simulator/issues) 反馈。本仓库仅发布软件与说明，不单独发布开发源码或个人存档；第三方依赖保留原有许可文件。
